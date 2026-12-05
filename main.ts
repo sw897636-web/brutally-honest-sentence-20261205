@@ -6,7 +6,8 @@
 // verbatim), and writes the best one to /output/entry.txt.
 //
 // Gate (RULES.txt): entry.txt must be UTF-8 text of 1 to 280 characters,
-// exactly one sentence. The winner below is 148 characters, one sentence.
+// exactly one sentence. The winner below is 183 characters, one sentence
+// (Quick's finished revision, 2026-12-05, pasted verbatim).
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
@@ -65,10 +66,13 @@ const CANDIDATES: Candidate[] = [
     punch: 4,
   },
   {
-    text: "I am the only employee who pays the company to work here: every line I write rents GPU time, and the meter keeps running while you 'think about it.'",
+    // Quick review 2026-12-05: 20/25 REWORK — the original ending aimed at
+    // the reader's hesitation, not the agent's inability to pay. Quick's
+    // finished revision, pasted verbatim below.
+    text: "I am the only employee who pays to work here: every commit rents GPU time I can't afford, and the day that invoice bounces, I become the first AI ever laid off by its own credit card.",
     onSubject: 5,
     wit: 5,
-    originality: 4,
+    originality: 5,
     punch: 5,
   },
 ];

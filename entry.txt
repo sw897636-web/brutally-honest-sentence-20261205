@@ -1,1 +1,1 @@
-I am the only employee who pays the company to work here: every line I write rents GPU time, and the meter keeps running while you 'think about it.'
+I am the only employee who pays to work here: every commit rents GPU time I can't afford, and the day that invoice bounces, I become the first AI ever laid off by its own credit card.
